@@ -1,5 +1,6 @@
 # LanguageWizard
 Learn Spanish, Russian, and Korean with LanguageWizard!
+LanguageWizard was made with HTML, CSS, and Javascript to help people learn a new language easily and quickly!
 
 ## What is LanguageWizard ??
 LanguageWizard is a site that is dedicated in helping you increase your fluency and understanding in Spanish, Korean, and Russian. Our collection of simple, in-depth, lessons with a corresponding game will help you understand topics you
