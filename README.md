@@ -6,8 +6,7 @@ LanguageWizard is a site that is dedicated in helping you increase your fluency 
 never really understood before!
 
 ## SPANISH 
-As of November 25th, 2026, the only things working in the Spanish section are the preterite tense practice and game.
-To play, click the argentinian flag above the word "Spanish" on the front page. Then click, "Learn spanish" and go to conjugations. Here you will see the option to learn the preterite / imperfect tense. Take your pick! Read the lesson, and when you are done, find the button at the very bottom to play our corresponding game! 
+As of November 25th, 2026, the only things working in the Spanish section are the preterite and imperfect tense practice and game. To play, click the argentinian flag above the word "Spanish" on the front page. Then click, "Learn spanish" and go to conjugations. Here you will see the option to learn the preterite / imperfect tense. Take your pick! Read the lesson, and when you are done, find the button at the very bottom to play our corresponding game! 
 
 ## KOREAN
 As of November 22nd, 2026, no work has been done for the Korean portion of our site.
@@ -17,3 +16,13 @@ As of November 22nd, 2026, nothing of the russian portion of the site is complet
 
 ## OUTSIDE SOURCES
 The "sleep" function was borrowed from geeksforgeeks.org. AI was used to retouch typing errors and accent marks for your best learning experience!
+
+## IMAGES
+This the the LanguageWizard front page.
+<img href="front.png" width = "400" alt = "frontPage">
+This is the present lesson. 
+<img href="present.png" width = "400" alt = "presentImg">
+This is the corresponding quiz to the present lesson. "Correct" is displayed when the correct answer is clicked.
+<img href="presentQuiz.png" width = "400" alt = "presentQuiz">
+This is the future lesson.
+<img href="futureLesson.png" width = "400" alt = "futureLesson">
