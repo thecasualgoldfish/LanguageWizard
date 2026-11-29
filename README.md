@@ -24,7 +24,7 @@ This the the LanguageWizard front page.
 
 This is the present lesson. 
 
-<img src="present.png" width = "400" alt = "presentImg" id="img">
+<img src="presentLesson.png" width = "400" alt = "presentImg" id="img">
 
 This is the corresponding quiz to the present lesson. "Correct" is displayed when the correct answer is clicked.
 
