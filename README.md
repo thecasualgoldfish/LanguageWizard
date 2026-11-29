@@ -19,10 +19,17 @@ The "sleep" function was borrowed from geeksforgeeks.org. AI was used to retouch
 
 ## IMAGES
 This the the LanguageWizard front page.
+
 <img src="front.png" width = "400" alt = "frontPage" id="img">
+
 This is the present lesson. 
+
 <img src="present.png" width = "400" alt = "presentImg" id="img">
+
 This is the corresponding quiz to the present lesson. "Correct" is displayed when the correct answer is clicked.
+
 <img src="presentQuiz.png" width = "400" alt = "presentQuiz" id="img">
+
 This is the future lesson.
+
 <img src="futureLesson.png" width = "400" alt = "futureLesson" id="img">
