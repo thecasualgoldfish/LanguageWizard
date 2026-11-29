@@ -100,6 +100,10 @@ body {
     height: 450px;
 }
 
+.numList {
+    margin-bottom: 5px;
+}
+
 .title-page {
     display: flex;
     justify-content: center;
@@ -221,8 +225,6 @@ header {
     overflow-x: auto;
     margin-left: 10px;
     width: 750px;
-    margin-top: 10px;
-    
 }
 .title {
     margin-bottom: 0px;
