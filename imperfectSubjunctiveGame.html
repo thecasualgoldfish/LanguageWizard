@@ -18,16 +18,16 @@
         <p id="quest"></p>
         <div id="button-row">
             <button class="button" id="opt1">
-                <div id ="oneText"></div> 
+                <div class="text" id ="oneText"></div> 
             </button>
             <button class="button" id="opt2">
-                <div id ="twoText"></div> 
+                <div  class="text" id ="twoText"></div> 
             </button>
             <button class ="button" id="opt3">
-                <div id ="threeText"></div>    
+                <div class="text" id ="threeText"></div>    
             </button>
             <button class="button" id="opt4">
-                <div id ="fourText"></div>              
+                <div class="text" id ="fourText"></div>              
             </button>
         </div>
         <div id="message-row">
@@ -43,6 +43,12 @@
         </div>
         
     </body>
+    <script src="script.js"></script>
+    <script>
+        let button = false;
+        let quiz = true;
+        changeColor();
+    </script>
     <script>
         let one = document.querySelector("#opt1");
         let two = document.querySelector("#opt2");

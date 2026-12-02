@@ -335,22 +335,7 @@ header {
 
 }
 
-#oneText {
-    font-size: 20px;
-    margin-top: 15px;
-}
-
-#twoText {
-    font-size: 20px;
-    margin-top: 15px;
-}
-
-#threeText {
-    font-size: 20px;
-    margin-top: 15px;
-}
-
-#fourText {
+.text {
     font-size: 20px;
     margin-top: 15px;
 }
