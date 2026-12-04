@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <link href="style.css" rel="stylesheet">
+        <title>
+            Settings
+        </title>
+    </head>
+    <body id = "body">
+        <header id ="heading">
+            <a id="logo" href="index.html">
+                LanguageWizard
+            </a>
+        </header>
+        <span id ="welcome">
+            Settings
+        </span>
+        <div id="setting-card">
+            <div id="setting">
+                <button id="sbutton">
+                    <span id="setting-text">
+                        Click here to toggle LanguageWizard Dark Mode
+                    </span>
+                </button>
+        </div>
+        </div>
+    </body>
+    <script src="script.js"></script>
+    <script>
+        let button = true;
+    </script>
+    <script>
+        let change = document.querySelector("#sbutton");
+        let text = document.querySelector("#setting-text");  
+        let color = localStorage.getItem("theme") ?? "white";
+        
+        change.onclick = function(event) {
+            let color = localStorage.getItem("theme") ?? "white";
+            if (color == "dark") {
+                localStorage.setItem("theme", "white");
+                text.style.color = "black";
+                change.style.backgroundColor = "darkgray";
+                text.innerHTML = "Click here to toggle LanguageWizard Dark Mode"
+                changeColor();
+            }
+            else {
+                localStorage.setItem("theme", "dark");
+                text.style.color = "whitesmoke";
+                change.style.backgroundColor = "black";
+                text.innerHTML = "Click here to toggle  LanguageWizard Light Mode"
+                changeColor();
+            }
+        }
+        changeColor();
+    </script>
+</html>

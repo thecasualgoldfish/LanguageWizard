@@ -3,31 +3,31 @@
     <link href="style.css" rel = "stylesheet">
     <head>
         <title>
-            Preterite Review Game
+            Present Perfect Game
         </title>
     </head>
-    <body>
+    <body id="body">
         <header id="heading">
             <a id="logo" href="index.html">
                 LanguageWizard
             </a>
         </header>
         <h1 class="game-title">
-            Preterite Game
+            Present Perfect
         </h1>
         <p id="quest"></p>
         <div id="button-row">
             <button class="button" id="opt1">
-                <div id ="oneText"></div> 
+                <div class="text" id ="oneText"></div> 
             </button>
             <button class="button" id="opt2">
-                <div id ="twoText"></div> 
+                <div  class="text" id ="twoText"></div> 
             </button>
             <button class ="button" id="opt3">
-                <div id ="threeText"></div>    
+                <div class="text" id ="threeText"></div>    
             </button>
             <button class="button" id="opt4">
-                <div id ="fourText"></div>              
+                <div class="text" id ="fourText"></div>              
             </button>
         </div>
         <div id="message-row">
@@ -43,6 +43,12 @@
         </div>
         
     </body>
+    <script src="script.js"></script>
+    <script>
+        let button = false;
+        let quiz = false;
+        changeColor();
+    </script>
     <script>
         let one = document.querySelector("#opt1");
         let two = document.querySelector("#opt2");
@@ -66,60 +72,59 @@
         sure.style.visibility = "hidden"; 
                     
         questions = [
-            "How would you conjugate \"Ser\" in the preterite for \"yo\"?",
-            "What is the preterite ending for \"yo\" for -AR verbs?",
-            "What is the preterite ending for \"ustedes\" for -ER/-IR verbs?",
-            "What is the preterite ending for \"ellos\" for -ER/-IR verbs?",
-            "What is the preterite ending for \"nosotros\" for -AR verbs?",
-            "How would you conjugate \"Ver\" in the preterite for \"ustedes\"?",
-            "What is the preterite ending for \"él/ella/usted\" for -AR verbs?",
-            "What is the preterite ending for \"yo\" in -IR verbs?",
-            "How would you conjugate \"Dar\" in the preterite for \"Tú\"?",
-            "What is the preterite ending for \"ellos\" in -AR verbs?", 
-            "What is the preterite ending for \"nosotros\" in -IR/-ER verbs?",
-            "How would you conjugate \"Ver\" in the preterite for \"yo\"?",
-            "What is the preterite ending for \"Tú\" in -AR verbs?",
-            "How would you conjugate \"Ir\" in the preterite for \"yo\"?",
-            "How would you conjugate \"Ser\" in the preterite for \"Tú\"?",
-            "How would you conjugate \"Dar\" in the preterite for \"Nosotros\"?"
-             
+            "How would you conjugate \"Haber\" in the present tense for \"Yo\"?",
+            "How would you conjugate \"Haber\" in the present tense for \"Tu\"?",
+            "How would you conjugate \"Haber\" in the present tense for \"El/Ella/Usted\"?",
+            "How would you conjugate \"Haber \" in the present tense for \"Nosotros\"?",
+            "How would you conjugate \"Haber\" in the present tense for \"Ellos/Ustedes\"?",
+            "How would you conjugate \"Escribir\" as a past participle?",
+            "How would you conjugate \"Cubrir\" as a past participle?",
+            "How would you conjugate \"Abrir\" as a past participle?",
+            "How would you conjugate \"Morir\" as a past participle?",
+            "How would you conjugate \"Decir\" as a past participle?",
+            "How would you conjugate \"Ver\" as a past participle?",
+            "How would you conjugate \"Poner\" as a past participle?",
+            "How would you conjugate \"Volver\" as a past participle?",
+            "How would you conjugate \"Hacer\" as a past participle?",
+            "How would you conjugate \"Romper\" as a past participle?",
+            "How would you conjugate \"Revolver\" as a past participle?",
         ];
 
         let answers = [
-            ["Sí", "Fui", "Fue", "Fueron"],
-            ["-é", "-í", "-ó", "-aste"],
-            ["-ieron", "-aron", "-imos", "-emos"],
-            ["-aron", "-é", "-iste", "-ieron"],
-            ["-emos", "-aste", "-imos", "-amos"],
-            ["Vi", "Vimos", "Vieron", "Viste"],
-            ["-ió", "-ó", "-aste", "-asteis"],
-            ["-ió", "iamos","-í", "ieron" ],
-            ["Diste", "Di", "Dieron", "Dio"],
-            ["-an", "iaron", "aron", "an"],
-            ["-ieron", "-imos", "-é", "-émos"],
-            ["Viste", "Vio", "Vi", "Vieron"],
-            ["-iste", "-aste", "-as", "-es"],
-            ["Fui", "Sí", "Fue", "Fueron"],
-            ["Eres", "Estas", "Fuiste", "Siste"],
-            ["Dimos", "Damos", "Daramos", "Demos"]
+            ["Habo", "He", "Ha", "Ho"],
+            ["Has", "Ha", "Hes", "Habes"],
+            ["Ha", "He", "Habe", "Hes"],
+            ["Habamos", "Habemos", "Hamos", "Hemos"],
+            ["Haban", "Haben", "Hen", "Han"],
+            ["Escrido", "Escribido", "Escrito", "Escribito"],
+            ["Cubrido", "Cubierto", "Cubierdo", "Cubrito"],
+            ["Abierdo", "Abrido", "Abierto", "Abrito"],
+            ["Muerto", "Morido", "Morito", "Muerdo"],
+            ["Decito", "Decho", "Dicho", "Decido"],
+            ["Verido", "Visto", "Vido", "Vito"],
+            ["Puesdo", "Ponerido", "Puesto", "Ponido"],
+            ["Volverido", "Vuelto", "Volvido", "Vuelvido"],
+            ["Hecho", "Hacido", "Hacho", "Hechido"],
+            ["Rota", "Rompido", "Roto", "Rompito"],
+            ["Resuelto", "Resolvido", "Resuelido", "Resolito"],
         ];
 
-        let key = ["\"Fui\"", 
-        "\"-é\"",
-        "\"-ieron\"",
-        "\"-ieron\"",
-        "\"-amos\"",
-        "\"Vieron\"",
-        "\"-ó\"",
-        "\"-í\"",
-        "\"Diste\"",
-        "\"-aron\"",
-        "\"-imos\"",
-        "\"Vi\"",
-        "\"-aste\"",
-        "\"Fui\"", 
-        "\"Fuiste\"",
-        "\"Dimos\""
+        let key = [
+            "He",
+            "Has",
+            "Ha",
+            "Hemos",
+            "Han",
+            "Escrito",
+            "Cubierto",
+            "Abierto",
+            "Muerto",
+            "Dicho",
+            "Visto",
+            "Vuelto",
+            "Hecho",
+            "Roto",
+            "Resuelto"
                     ];
         let num;
         let answer;

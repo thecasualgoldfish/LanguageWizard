@@ -6,7 +6,7 @@
             Present Tense Review Game
         </title>
     </head>
-    <body>
+    <body id="body">
         <header id="heading">
             <a id="logo" href="index.html">
                 LanguageWizard
@@ -18,16 +18,16 @@
         <p id="quest"></p>
         <div id="button-row">
             <button class="button" id="opt1">
-                <div id ="oneText"></div> 
+                <div class="text" id ="oneText"></div> 
             </button>
             <button class="button" id="opt2">
-                <div id ="twoText"></div> 
+                <div  class="text" id ="twoText"></div> 
             </button>
             <button class ="button" id="opt3">
-                <div id ="threeText"></div>    
+                <div class="text" id ="threeText"></div>    
             </button>
             <button class="button" id="opt4">
-                <div id ="fourText"></div>              
+                <div class="text" id ="fourText"></div>              
             </button>
         </div>
         <div id="message-row">
@@ -43,6 +43,12 @@
         </div>
         
     </body>
+    <script src="script.js"></script>
+    <script>
+        let button = false;
+        let quiz = true;
+        changeColor();
+    </script>
     <script>
         let one = document.querySelector("#opt1");
         let two = document.querySelector("#opt2");
@@ -76,7 +82,7 @@
             "What is the present ending for \"yo\" in -IR verbs?",
             "How would you conjugate \"Dar\" in the present for \"Tú\"?",
             "What is the present ending for \"ellos\" in -AR verbs?", 
-            "What is the present ending for \"nosotros\" in -IR/-ER verbs?",
+            "What is the present ending for \"nosotros\" in -ER verbs?",
             "How would you conjugate \"Ver\" in the present for \"yo\"?",
             "What is the present ending for \"Tú\" in -AR verbs?",
             "How would you conjugate \"Ir\" in the present for \"yo\"?",
@@ -89,9 +95,9 @@
             ["So", "Soy", "Estoy", "Son"],
             ["-o", "-a", "-e", "-as"],
             ["-en", "-an", "-imos", "-emos"],
-            ["-aron", "-é", "-iste", "-ieron"],
+            ["-aron", "-é", "-iste", "-en"],
             ["-emos", "-aste", "-imos", "-amos"],
-            ["Vemos", "Veo", "Veen", "Ve"],
+            ["Vemos", "Veo", "Ven", "Ve"],
             ["-e", "-a", "-an", "-as"],
             ["-i", "-e","-o", "-a" ],
             ["Das", "Doy", "Dan", "Da"],
@@ -106,15 +112,15 @@
 
         let key = ["\"Soy\"", 
         "\"-o\"",
-        "\"-ieron\"",
-        "\"-ieron\"",
+        "\"-en\"",
+        "\"-en\"",
         "\"-amos\"",
-        "\"Veen\"",
+        "\"Ven\"",
         "\"-a\"",
         "\"-o\"",
         "\"Das\"",
         "\"-an\"",
-        "\"-imos\"",
+        "\"-emos\"",
         "\"Veo\"",
         "\"-as\"",
         "\"Voy\"", 
