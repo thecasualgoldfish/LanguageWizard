@@ -10,7 +10,7 @@ function changeColor() {
             click.style.color = "black";
             click.style.backgroundColor = "whitesmoke";
         }
-        if (quiz) {
+        else if (quiz) {
             let options = document.querySelectorAll(".text");
             let buttons = document.querySelectorAll(".button");
             options.forEach((option) => {
