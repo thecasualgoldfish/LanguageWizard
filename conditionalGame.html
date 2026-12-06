@@ -13,7 +13,7 @@
             </a>
         </header>
         <h1 class="game-title">
-            Preterite Game
+            Conditional Tense Game
         </h1>
         <p id="quest"></p>
         <div id="button-row">
@@ -47,7 +47,8 @@
     <script src="script.js"></script>
     <script>
         let button = false;
-        let quiz = false;
+        let quiz = true;
+        let settings = false;
         changeColor();
     </script>
     <script>
@@ -65,69 +66,68 @@
         let sorry = document.querySelector("#no");
         let again = document.querySelector("#again");
         let nothanks = document.querySelector("#nothanks");
-        let sure = document.querySelector("#sure")
+        let sure = document.querySelector("#sure");
         sorry.style.visibility = "hidden";
         congrats.style.visibility = "hidden";
         again.style.visibility = "hidden";
         nothanks.style.visibility = "hidden";
         sure.style.visibility = "hidden"; 
                     
-        questions = [
-            "How would you conjugate \"Ser\" in the preterite for \"yo\"?",
-            "What is the preterite ending for \"yo\" for -AR verbs?",
-            "What is the preterite ending for \"ustedes\" for -ER/-IR verbs?",
-            "What is the preterite ending for \"ellos\" for -ER/-IR verbs?",
-            "What is the preterite ending for \"nosotros\" for -AR verbs?",
-            "How would you conjugate \"Ver\" in the preterite for \"ustedes\"?",
-            "What is the preterite ending for \"él/ella/usted\" for -AR verbs?",
-            "What is the preterite ending for \"yo\" in -IR verbs?",
-            "How would you conjugate \"Dar\" in the preterite for \"Tú\"?",
-            "What is the preterite ending for \"ellos\" in -AR verbs?", 
-            "What is the preterite ending for \"nosotros\" in -IR/-ER verbs?",
-            "How would you conjugate \"Ver\" in the preterite for \"yo\"?",
-            "What is the preterite ending for \"Tú\" in -AR verbs?",
-            "How would you conjugate \"Ir\" in the preterite for \"yo\"?",
-            "How would you conjugate \"Ser\" in the preterite for \"Tú\"?",
-            "How would you conjugate \"Dar\" in the preterite for \"Nosotros\"?"
-             
+        let questions = [
+            "What is the conditional tense ending for \"El/Ella/Usted\"?",
+            "How would you conjugate \"Poder\" in the conditional tense for \"Tu\"?",
+            "What is the conditional tense ending for \"Ellos/Ustedes\"?",
+            "What is the conditional tense ending for \"Nosotros\"?",
+            "What is the conditional tense ending for \"Yo\"?",
+            "What is the conditional tense ending for \"Tu\"?",
+            "How would conjugate \"Tener\" in the conditional tense for \"Nostoros\"?",
+            "How would you conjugate \"Decir\" in the conditional tense for \"Yo\"?",
+            "How would you conjugate \"Querer\" in the conditional tense for \"Ellos/Ustedes\"?",
+            "How would you conjugate \"Poner\" in the conditional tense for \"El/Ella/Usted\"?",
+            "How would you conjugate \"Habria\" in the conditional tense for \"Tu\"?",
+            "How would you conjugate \"Hacer\" in the conditional tense for \"Ellos/Ustedes\"?",
+            "How would you conjugae \"Sabr\" in the conditional tense for \"Yo\"?",
+            "How would you conjugate \"Tener\" in the past subjunctive for \"El/Ella/Usted\"?",
+            "How would you conjugate \"Escribir\" in the past subjunctive for \"Nosotros\"?",
+            "How would you conjugate \"Salir\" in the conditional tense for \"Tu\"?"
         ];
 
         let answers = [
-            ["Sí", "Fui", "Fue", "Fueron"],
-            ["-é", "-í", "-ó", "-aste"],
-            ["-ieron", "-aron", "-imos", "-emos"],
-            ["-aron", "-é", "-iste", "-ieron"],
-            ["-emos", "-aste", "-imos", "-amos"],
-            ["Vi", "Vimos", "Vieron", "Viste"],
-            ["-ió", "-ó", "-aste", "-asteis"],
-            ["-ió", "iamos","-í", "ieron" ],
-            ["Diste", "Di", "Dieron", "Dio"],
-            ["-an", "iaron", "aron", "an"],
-            ["-ieron", "-imos", "-é", "-émos"],
-            ["Viste", "Vio", "Vi", "Vieron"],
-            ["-iste", "-aste", "-as", "-es"],
-            ["Fui", "Sí", "Fue", "Fueron"],
-            ["Eres", "Estas", "Fuiste", "Siste"],
-            ["Dimos", "Damos", "Daramos", "Demos"]
+            ["-a", "-ia", "-ie", "-ias"],
+            ["Podrias", "Poderias", "Podias", "Podria"],
+            ["-ian", "an", "ien", "en"],
+            ["emos", "amos", "iemos", "Iamos"],
+            ["-a","-o","-io","-ia"],
+            ["ia","ies", "ias", "as"],
+            ["Tendramos" , "Tendriamos", "Teneriamos", "Teniamos"],
+            ["Decia", "Deciria", "Diria", "Dirria"],
+            ["Querrian", "Querian", "Quererian", "Quian"],
+            ["Ponria", "Ponia", "Pondria", "Poneria"],
+            ["Harrias", "Habrias", "Haberias", "Habias"],
+            ["Hacian", "Hacerian", "Harian", "Harrian"],
+            ["Sabras","Sabrias", "Saberias", "Sabias"],
+            ["Tuviera", "Tuviere", "Teniera", "Tendria"],
+            ["Escribiera ", "Escribariamos", "Escribieramos", "Escribiriamos"],
+            ["Saldrias", "Salirias", "Salias", "Saldras"]      
         ];
 
-        let key = ["\"Fui\"", 
-        "\"-é\"",
-        "\"-ieron\"",
-        "\"-ieron\"",
-        "\"-amos\"",
-        "\"Vieron\"",
-        "\"-ó\"",
-        "\"-í\"",
-        "\"Diste\"",
-        "\"-aron\"",
-        "\"-imos\"",
-        "\"Vi\"",
-        "\"-aste\"",
-        "\"Fui\"", 
-        "\"Fuiste\"",
-        "\"Dimos\""
-                    ];
+        let key = [
+            "\"Ia\"",
+            "\"Podrias\"",
+            "\"Ian\"",
+            "\"Iamos\"",
+            "\"-ia\"",
+            "\"-ias\"",
+            "\"Tendriamos\"",
+            "\"Diria\"",
+            "\"Querrian\"", 
+            "\"Pondria\"",
+            "\"Habrias\"",
+            "\"Harian\"",    
+            "\"Escribieramos\"",
+            "\"Saldrias\""
+
+        ];
         let num;
         let answer;
         let i = 0;

@@ -7,7 +7,7 @@ LanguageWizard is a site that is dedicated in helping you increase your fluency 
 never really understood before!
 
 ## SPANISH 
-As of November 29th, 2026, the only things working in the Spanish section are the preterite, imperfect, present, and future tense practice and game. To play, click the argentinian flag above the word "Spanish" on the front page. Then click, "Learn Spanish" and go to conjugations. Here you will see the option to learn the prior stated tenses. Take your pick! Read the lesson, and when you are done, find the button at the very bottom to play our corresponding game! 
+As of November 29th, 2026, the only things working in the Spanish section are the preterite, imperfect, present, present perfect, and future tense practice and game. To play, click the argentinian flag above the word "Spanish" on the front page. Then click, "Learn Spanish" and go to conjugations. Here you will see the option to learn the prior stated tenses. Take your pick! Read the lesson, and when you are done, find the button at the very bottom to play our corresponding game! 
 
 ## KOREAN
 As of November 22nd, 2026, no work has been done for the Korean portion of our site. In the future, there will be a conjugation, vocab, and flashcard section. These should be added by 2027.
