@@ -17,7 +17,7 @@ function changeColor() {
                 option.style.color = "black";
             })
             buttons.forEach((button) => {
-                button.style.backgroundColor = "whitesmoke";
+                button.style.backgroundColor = "darkgray";
             })
         }
     }

@@ -165,9 +165,6 @@ button {
     flex-direction: row;
     gap: 20px;
     padding: 20px;
-    flex-wrap: nowrap;
-    overflow-x: auto;
-
 }
 
 .card-row {
@@ -175,8 +172,6 @@ button {
     flex-direction: row;
     gap: 20px;
     justify-content: center;
-    flex-wrap: nowrap;
-    overflow-x: auto;
     text-align: center;
     height: 220px;
 }
@@ -187,9 +182,7 @@ button {
     display: flex;
     flex-direction: row;
     gap: 335px;
-    padding: 20px;
-    flex-wrap: nowrap;
-    overflow-x: auto;
+    padding: 1px;
     margin-left: 160px;
     font-size: 50px;
     font: sans-serif;
@@ -354,7 +347,7 @@ header {
     justify-content: center;
     margin-top: 15px;
     width: 300px;
-    height: 50px;
+    height: 110px;
     background-color: darkgray;
 }
 
@@ -366,5 +359,5 @@ header {
 #setting-text {
     margin-top: 10px;
     font-size: x-large;
-    
+
 }
