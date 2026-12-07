@@ -4,19 +4,24 @@ LanguageWizard was made with HTML, CSS, and Javascript to help people learn a ne
 
 ## What is LanguageWizard ??
 LanguageWizard is a site that is dedicated in helping you increase your fluency and understanding in Spanish, Korean, and Russian. Our collection of simple, in-depth, lessons with a corresponding game will help you understand topics you
-never really understood before!
+never really understood before! At any point, if you wish to return to the home page, click the "LanguageWizard" logo in the top left. 
 
 ## SPANISH 
-As of November 29th, 2026, the only things working in the Spanish section are the preterite, imperfect, present, present perfect, and future tense practice and game. To play, click the argentinian flag above the word "Spanish" on the front page. Then click, "Learn Spanish" and go to conjugations. Here you will see the option to learn the prior stated tenses. Take your pick! Read the lesson, and when you are done, find the button at the very bottom to play our corresponding game! 
+As of December 6th, 2026, the only things working in the Spanish section are the preterite, imperfect, present, present perfect, conditional, and future tense practice and game. To play, click the argentinian flag above the word "Spanish" on the front page. Then click, "Learn Spanish" and go to conjugations. Here you will see the option to learn the prior stated tenses. Take your pick! Read the lesson, and when you are done, find the button at the very bottom to play our corresponding game! 
 
 ## KOREAN
-As of November 22nd, 2026, no work has been done for the Korean portion of our site. In the future, there will be a conjugation, vocab, and flashcard section. These should be added by 2027.
+As of December 6th, 2026, no work has been done for the Korean portion of our site. In the future, there will be a conjugation, vocab, and flashcard section. These should be added by 2027.
 
 ## RUSSIAN 
-As of November 22nd, 2026, nothing of the Russian portion of the site is complete. However, if it interests you, a portion of the Nominative case lesson is done. To access it, click the Russian Flag above the word "Russian" on the front page. Then, click "Learn Russian" and go to "Cases". Here you will see Nominative case as the first numbered case. Click on the card and get to learning! There is currently no game for this lesson. 
+As of December 6th, 2026, the only thing complete on the Russian portion of the site is the Russian colors vocabulary. To access this, click on the Russian flag and then click on the "vocabulary" card. Then, click on the "colors" card. Now, you will be presented with the vocabulary word in english and russian with a corresponding audio on how to pronounce the word in Russian. Enjoy! Additionally, if it interests you, a portion of the Nominative case lesson is done. To access it, click the Russian Flag above the word "Russian" on the front page. Then, click "Learn Russian" and go to "Cases". Here you will see Nominative case as the first numbered case. Click on the card and get to learning! There is currently no game for this lesson.
+
+## SETTINGS
+To help improve your experience, LanguageWizard now has a dark mode! To access it, go to the home page and click the "Settings"
+button in the top right. Then, click the button to change the theme. This will follow you across the whole site and remember 
+you for future visits.
 
 ## OUTSIDE SOURCES
-The "sleep" function was borrowed from geeksforgeeks.org. AI was used to retouch typing errors and accent marks for your best learning experience!
+The "sleep" function was borrowed from geeksforgeeks.org. The teaching material taken from school textbooks, personal tutor notes, and various online websites. The audio recording on the vocabulary pages are from (https://ttsmaker.in/text-to-speech/russian/) AI was used to find these websites that provided the teaching material. (bergerinstitutespanish.com) (quizlet.com) AI was used to retouch typing, factual errors, and accent marks for your best learning experience! 
 
 ## IMAGES
 This the the LanguageWizard front page.
