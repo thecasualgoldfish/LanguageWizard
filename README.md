@@ -21,7 +21,7 @@ button in the top right. Then, click the button to change the theme. This will f
 you for future visits.
 
 ## OUTSIDE SOURCES
-The "sleep" function was borrowed from geeksforgeeks.org. The teaching material taken from school textbooks, personal tutor notes, and various online websites. The audio recording on the vocabulary pages are from (https://ttsmaker.in/text-to-speech/russian/) AI was used to find these websites that provided the teaching material. (bergerinstitutespanish.com) (quizlet.com) AI was used to retouch typing, factual errors, and accent marks for your best learning experience! 
+The "sleep" function was borrowed from geeksforgeeks.org. The teaching material taken from school textbooks, personal tutor notes, and various online websites. The audio recording on the vocabulary pages are from (https://ttsmaker.in/text-to-speech/russian/) AI was used in the creation of lessons but took a minimal part. I used AI to create the acronyms for common uses you see on the lesson pages and to create examples for these uses. The explainations were done by hand. Some teaching material came from (bergerinstitutespanish.com) and (quizlet.com) AI was used to retouch typing, factual errors, and accent marks for your best learning experience! 
 
 ## IMAGES
 This the the LanguageWizard front page.
