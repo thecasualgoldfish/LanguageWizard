@@ -217,7 +217,7 @@ header {
     flex-wrap: nowrap;
     overflow-x: auto;
     margin-left: 10px;
-    width: 750px;
+    width: 1100px;
 }
 .title {
     margin-bottom: 0px;
@@ -353,13 +353,13 @@ header {
 .eng {
     margin-right: 10px;
     margin-top: 7px;
-    font-size: xx-large
+    font-size: x-large;
 }
 
 .def {
     margin-top: 7px;
     margin-right: 10px;
-    font-size: xx-large;
+    font-size: x-large;
 }
 
 .audio {
