@@ -217,7 +217,8 @@ header {
     flex-wrap: nowrap;
     overflow-x: auto;
     margin-left: 10px;
-    width: 1100px;
+    width: 1080px;
+    margin-bottom: 1px;
 }
 .title {
     margin-bottom: 0px;
@@ -352,21 +353,26 @@ header {
 
 .eng {
     margin-right: 10px;
-    margin-top: 7px;
-    font-size: x-large;
+    margin-top: 15px;
+    font-size: large;
 }
 
 .def {
-    margin-top: 7px;
+    margin-top: 15px;
     margin-right: 10px;
-    font-size: x-large;
+    font-size: large;
+}
+
+.rusnummes {
+    font-size: 15px;
 }
 
 .audio {
     width: 200px;
     height: 40px;
-    margin-top: 10px;
+    margin-top: 5px;
     color: black;
+    margin-right: 10px;
 }
 #setting {
     display: flex;
