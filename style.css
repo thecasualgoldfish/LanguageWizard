@@ -154,8 +154,8 @@ button {
 }
 .flag {
     width: 375px;
-    height: 200x;
-    margin-left: 40px;
+    height: 250x;
+    margin-left: 60px;
     margin-right: 40px;
     margin-top: 50px;
 }
@@ -181,11 +181,15 @@ button {
 .text-row {
     display: flex;
     flex-direction: row;
-    gap: 335px;
+    gap: 375px;
     padding: 1px;
     margin-left: 160px;
     font-size: 50px;
     font: sans-serif;
+}
+
+#underKorean {
+    margin-left
 }
 
 header {
@@ -193,6 +197,7 @@ header {
     height: 50px;
     margin: none;
 }
+
 
 .small-title {
     color: black;
@@ -214,7 +219,7 @@ header {
 .lesson-row {
     display: flex;
     flex-direction: row;
-    flex-wrap: nowrap;
+    flex-wrap: wrap;
     overflow-x: auto;
     margin-left: 10px;
     width: 1080px;
@@ -229,9 +234,10 @@ header {
 #img {
     margin-top: 10px;
 }
-#russianfoot {
-    margin-top: 200px;
-    margin-left: 30px;
+
+.russianfoot {
+    margin-top: 300px;
+    margin-left: 10px;
 }
 
 .title-row {
@@ -334,7 +340,7 @@ header {
 }
 
 #settings {
-    margin-left: 750px;
+    margin-left: 1120px;
     text-decoration: none;
     color: whitesmoke;
     font-size: 35px;
@@ -352,7 +358,7 @@ header {
 }
 
 .eng {
-    margin-right: 10px;
+    margin-right: 5px;
     margin-top: 15px;
     font-size: large;
 }
@@ -372,7 +378,7 @@ header {
     height: 40px;
     margin-top: 5px;
     color: black;
-    margin-right: 10px;
+    margin-right: 9px;
 }
 #setting {
     display: flex;
