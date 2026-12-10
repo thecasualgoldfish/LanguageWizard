@@ -6,8 +6,8 @@
             Russian Vocab (Numbers)
         </title>
     </head>
-    <body>
-        <img src="rusnumbers.png" id="nomimg">
+    <body id="body">
+        <img src="rusnum.png" id="nomimg">
         <header id="heading">
             <a id="logo" href="index.html">
                 LanguageWizard
@@ -19,10 +19,15 @@
             </h1>
         </div>
         <div class="lesson-row">
-            "How many pets do you have?", "How old are you?" are all pretty common questions. Even saying how many of something
-            you have is extremely common! Numbers are everywhere, arguably one of the most important vocabulary topics
-            and you should know how to say them in Russian.
+            <p class = "rusnummes">
+                "How many pets do you have?", "How old are you?" are all pretty common questions. Even saying how many of something
+                you have is extremely common! Numbers are everywhere, arguably one of the most important vocabulary topics
+                and you should know how to say them in Russian.
+            </p>
         </div>
+        <h2 class="lesson-row">
+            Numbers 1-20
+        </h2>
         <div class="lesson-row">
             <h1 class="eng">One - </h1>
             <h1 class="def" lang="ru">один (odin)</h1>
@@ -147,7 +152,7 @@
             </audio> 
         </div>
         <div class="lesson-row">
-            <p>To count further into 20, just say "twenty" and then add the ones place after. For instance,
+            <p class = "rusnummes">To count further into 20, just say "twenty" and then add the ones place after. For instance,
                 "twenty-four" would be "двадцать четыре". двадцать is twenty and четыре is four. You 
                 do the same with each group of numbers! 
             </p>
@@ -320,13 +325,22 @@
         <h1 class="lesson-row">
             Beyond
         </h1>
-        <p class="lesson-row">
-            When counting the number of anything, the genetive case is triggered. This is not the whole case, and just the basics. However, for "thousand" (тысяча)
-            which is a feminine noun ending in "a", look at the last number of the number to decide what to replace "a" with. Notice how in "десять тысяч", there is an
-            absence of the "a". From numbers 1-4 you replace the "a" with an "и" like "три тысячи". From numbers 5-20, the "a" is removed. After that, look at the last 
-            number. Remember, "0" removes the "a"! This only works with feminine nouns ending in "a" to help you learn how to count higher. To learn how to count
-            no matter the noun's gender, see the "Genetive Case" lesson under the "Learn Russian" tab. 
-        </p>
+        <div class="lesson-row">
+            <p class="rusnummes">
+                When counting the number of anything, the genetive case is triggered. This is not the whole case, and just the basics. However, for "thousand" (тысяча)
+                which is a feminine noun ending in "a", look at the last number of the number to decide what to replace "a" with. Notice how in "десять тысяч", there is an
+                absence of the "a". From numbers 1-4 you replace the "a" with an "и" like "три тысячи". From numbers 5-20, the "a" is removed. After that, look at the last 
+                number. Remember, "0" removes the "a"! This only works with feminine nouns ending in "a" to help you learn how to count higher. To learn how to count
+                no matter the noun's gender, see the "Genetive Case" lesson under the "Learn Russian" tab. 
+            </p>
+        </div>
+        <div class="lesson-row">
+            <a href="rusNumGame.html">
+                <button id="game-button">
+                    Click here to play the corresponding lesson game!
+                </button>
+            </a>
+        </div>   
     </body>
     <script src="script.js"></script>
     <script>
