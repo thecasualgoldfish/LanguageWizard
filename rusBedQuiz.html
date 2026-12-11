@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <link href="style.css" rel = "stylesheet">
+        <title>
+            Conditional Review Game
+        </title>
+    </head>
+    <body id="body">
+        <header id="heading">
+            <a id="logo" href="index.html">
+                LanguageWizard
+            </a>
+        </header>
+        <h1 class="game-title">
+            Conditional Tense Game
+        </h1>
+        <p id="quest"></p>
+        <div id="button-row">
+            <button class="button" id="opt1">
+                <div class="text" id ="oneText"></div> 
+            </button>
+            <button class="button" id="opt2">
+                <div  class="text" id ="twoText"></div> 
+            </button>
+            <button class ="button" id="opt3">
+                <div class="text" id ="threeText"></div>    
+            </button>
+            <button class="button" id="opt4">
+                <div class="text" id ="fourText"></div>              
+            </button>          
+            </button>
+        </div>
+        <div id="message-row">
+            <h1 id="congrats"></h1>
+        </div>
+        <div id = "message-row">
+            <h1 id="no"></h1>
+        </div>
+        <div id="sure">You have completed the game, do you want to play again?</div>
+        <div id = row-button>
+            <button id = "again">Yes, play again</button>
+            <button id= "nothanks">No, take me to home</button>
+        </div>
+        
+    </body>
+       <footer class="rusgamefoot">
+        <img src="https://flagsapi.com/RU/flat/64.png">
+        <img src="https://flagsapi.com/RU/flat/64.png">
+        <img src="https://flagsapi.com/RU/flat/64.png">
+        <img src="https://flagsapi.com/RU/flat/64.png">
+        <img src="https://flagsapi.com/RU/flat/64.png">
+        <img src="https://flagsapi.com/RU/flat/64.png">
+        <img src="https://flagsapi.com/RU/flat/64.png">
+        <img src="https://flagsapi.com/RU/flat/64.png">
+        <img src="https://flagsapi.com/RU/flat/64.png">
+        <img src="https://flagsapi.com/RU/flat/64.png">
+        <img src="https://flagsapi.com/RU/flat/64.png">
+        <img src="https://flagsapi.com/RU/flat/64.png">
+        <img src="https://flagsapi.com/RU/flat/64.png">
+        <img src="https://flagsapi.com/RU/flat/64.png">
+        <img src="https://flagsapi.com/RU/flat/64.png">
+        <img src="https://flagsapi.com/RU/flat/64.png">
+        <img src="https://flagsapi.com/RU/flat/64.png">
+        <img src="https://flagsapi.com/RU/flat/64.png">
+        <img src="https://flagsapi.com/RU/flat/64.png">
+        <img src="https://flagsapi.com/RU/flat/64.png">
+        <img src="https://flagsapi.com/RU/flat/64.png">
+        <img src="https://flagsapi.com/RU/flat/64.png">
+    </footer>
+    <script src="script.js"></script>
+    <script>
+        let button = false;
+        let quiz = true;
+        let settings = false;
+        changeColor();
+    </script>
+    <script>
+        let one = document.querySelector("#opt1");
+        let two = document.querySelector("#opt2");
+        let three = document.querySelector("#opt3");
+        let four = document.querySelector("#opt4");
+        let question = document.querySelector("#quest");
+        let buttons = document.querySelectorAll(".button");
+        let oneText = document.querySelector("#oneText");
+        let twoText = document.querySelector("#twoText");
+        let threeText = document.querySelector("#threeText");
+        let fourText = document.querySelector("#fourText");
+        let congrats = document.querySelector("#congrats");
+        let sorry = document.querySelector("#no");
+        let again = document.querySelector("#again");
+        let nothanks = document.querySelector("#nothanks");
+        let sure = document.querySelector("#sure");
+        sorry.style.visibility = "hidden";
+        congrats.style.visibility = "hidden";
+        again.style.visibility = "hidden";
+        nothanks.style.visibility = "hidden";
+        sure.style.visibility = "hidden"; 
+                    
+        let questions = [
+            "How would you say \"Pillow\" in Russian?", 
+            "How would you say \"Bed\" in Russian?",
+            "How would you say \"Blanket\" in Russian?",
+            "How would you say \"Cupboard/Wardrobe\"",
+            "How would you say \"Lamp\" in Russian?",
+            "How would you say \"Table\" in Russian?",
+            "How would you say \"Matress\" in Russian?",
+            "How would you say \"Alarm Clock\" in Russian?",
+            "How would you say \"Chair\" in Russian?",
+            "How would you say \"Clothes\" in Russian?",
+            "How would you say \"Door\" in Russian?",
+            "How would you say \"Window\" in Russian?",
+            "How would you say \"Rug\" in Russian?",
+            "How would you say \"Curtains\" in Russian?",
+            "How would you say \"Book\" in Russian?",
+            "How would you say \"Rug\" in Russian?"
+        ];
+
+        let answers = [
+            ["", "", "", ""],
+            ["", "", "", ""],
+            ["", "", "", ""],
+            ["", "", "", ""],
+            ["", "", "", ""],
+            ["", "", "", ""],
+            ["", "", "", ""],
+            ["", "", "", ""],
+            ["", "", "", ""],
+            ["", "", "", ""],
+            ["", "", "", ""],
+            ["", "", "", ""],
+            ["", "", "", ""],
+            ["", "", "", ""],
+            ["", "", "", ""],
+            ["", "", "", ""],
+                
+        ];
+
+        let key = [
+            
+
+        ];
+        let num;
+        let answer;
+        let i = 0;
+        function sleep(time)
+        {
+            return new Promise((resolve) => setTimeout(resolve, time));
+        }
+
+        one.onclick =  async function(event) {
+            event.preventDefault();
+            if (num == 2 || num == 3 || num == 9 || num == 14 || num == 16) {
+                congrats.style.visibility = "visible";
+                congrats.innerHTML = "Correct!";
+                await sleep(1000);
+                congrats.style.visibility = "hidden";
+                if (i == 15) {
+                    await sleep(1000);
+                    congrats.style.visibility = "hidden";
+                    again.style.visibility = "visible";
+                    nothanks.style.visibility = "visible";
+                    sure.style.visibility = "visible"; 
+                    again.onclick = function(event) {
+                        i = 0;  
+                        changeQuestion(i);
+                    }
+                    nothanks.onclick = function(event) {
+                        window.location.href = "index.html";
+                        return;
+                    }
+                }
+                else {
+                    i++;
+                    changeQuestion(i);
+                }
+            }
+
+            else {
+                sorry.style.visibility = "visible";
+                sorry.innerHTML = "Sorry, the answer was " + answer;
+                await sleep(1000);
+                sorry.style.visibility = "hidden";
+                if (i == 15) {
+                    await sleep(1000);
+                    congrats.style.visibility = "hidden";
+                    again.style.visibility = "visible";
+                    nothanks.style.visibility = "visible";
+                    sure.style.visibility = "visible"; 
+                    again.onclick = function(event) {
+                        i = 0;  
+                        changeQuestion(i);
+                    }
+                    nothanks.onclick = function(event) {
+                        window.location.href = "index.html";
+                        return;
+                    }
+                }
+                else {
+                    i++;
+                    changeQuestion(i);
+                }
+            }
+        }
+        two.onclick = async function(event) {
+            event.preventDefault();
+            if (num == 1 || num == 7 || num == 11 || num == 13) {
+                congrats.style.visibility = "visible";
+                congrats.innerHTML = "Correct!";
+                await sleep(1000);
+                congrats.style.visibility = "hidden";
+                if (i == 15) {
+                    await sleep(1000);
+                    congrats.style.visibility = "hidden";
+                    again.style.visibility = "visible";
+                    nothanks.style.visibility = "visible";
+                    sure.style.visibility = "visible"; 
+                    again.onclick = function(event) {
+                        i = 0;  
+                        changeQuestion(i);
+                    }
+                    nothanks.onclick = function(event) {
+                        window.location.href = "index.html";
+                        return;
+                    }
+                }
+                else {
+                    i++;
+                    changeQuestion(i);
+                }
+            }
+            else {
+                sorry.style.visibility = "visible";
+                sorry.innerHTML = "Sorry, the answer was " + answer;
+                await sleep(1000);
+                sorry.style.visibility = "hidden";
+                if (i == 15) {
+                    await sleep(1000);
+                    congrats.style.visibility = "hidden";
+                    again.style.visibility = "visible";
+                    nothanks.style.visibility = "visible";
+                    sure.style.visibility = "visible"; 
+                    again.onclick = function(event) {
+                        i = 0;  
+                        changeQuestion(i);
+                    }
+                    nothanks.onclick = function(event) {
+                        window.location.href = "index.html";
+                        return;
+                    }
+                }
+                else {
+                    i++;
+                    changeQuestion(i);
+                }
+            }
+        }
+        three.onclick = async function(event) {
+            event.preventDefault();
+            if (num == 6 || num == 8 || num == 10 || num == 12 || num == 15) {
+                congrats.style.visibility = "visible";
+                congrats.innerHTML = "Correct!";
+                await sleep(1000);
+                congrats.style.visibility = "hidden";
+                if (i == 15) {
+                    await sleep(1000);
+                    congrats.style.visibility = "hidden";
+                    again.style.visibility = "visible";
+                    nothanks.style.visibility = "visible";
+                    sure.style.visibility = "visible"; 
+                    again.onclick = function(event) {
+                        i = 0;  
+                        changeQuestion(i);
+                    }
+                    nothanks.onclick = function(event) {
+                        window.location.href = "index.html";
+                        return;
+                    }
+                }
+                else {
+                    i++;
+                    changeQuestion(i);
+                }
+            }
+            else {
+                sorry.style.visibility = "visible";
+                sorry.innerHTML = "Sorry, the answer was " + answer;
+                await sleep(1000);
+                sorry.style.visibility = "hidden";
+                if (i == 15) {
+                    await sleep(1000);
+                    congrats.style.visibility = "hidden";
+                    again.style.visibility = "visible";
+                    nothanks.style.visibility = "visible";
+                    sure.style.visibility = "visible"; 
+                    again.onclick = function(event) {
+                        i = 0;  
+                        changeQuestion(i);
+                    }
+                    nothanks.onclick = function(event) {
+                        window.location.href = "index.html";
+                        return;
+                    }
+                }
+                else {
+                    i++;
+                    changeQuestion(i);
+                }
+            }
+        }
+        four.onclick = async function(event) {
+            event.preventDefault();
+            if (num == 4 || num == 5) {
+                congrats.style.visibility = "visible";
+                congrats.innerHTML = "Correct!";
+                await sleep(1000);
+                congrats.style.visibility = "hidden";
+                if (i == 15) {
+                    await sleep(1000);
+                    congrats.style.visibility = "hidden";
+                    again.style.visibility = "visible";
+                    nothanks.style.visibility = "visible";
+                    sure.style.visibility = "visible"; 
+                    again.onclick = function(event) {
+                        i = 0;  
+                        changeQuestion(i);
+                    }
+                    nothanks.onclick = function(event) {
+                        window.location.href = "index.html";
+                        return;
+                    }
+                }
+                else {
+                    i++;
+                    changeQuestion(i);
+                }
+            }
+            else {
+                sorry.style.visibility = "visible";
+                sorry.innerHTML = "Sorry, the answer was " + answer;
+                await sleep(1000);
+                sorry.style.visibility = "hidden";
+                if (i == 15) {
+                    await sleep(1000);
+                    congrats.style.visibility = "hidden";
+                    again.style.visibility = "visible";
+                    nothanks.style.visibility = "visible";
+                    sure.style.visibility = "visible"; 
+                    again.onclick = function(event) {
+                        i = 0;  
+                        changeQuestion(i);
+                    }
+                    nothanks.onclick = function(event) {
+                        window.location.href = "index.html";
+                        return;
+                    }
+                }
+                else {
+                    i++;
+                    changeQuestion(i);
+                }
+            }
+            
+        }
+        
+        function changeQuestion(i) {
+            sure.style.visibility = "hidden"; 
+            again.style.visibility = "hidden";
+            nothanks.style.visibility = "hidden";
+            question.innerHTML = questions[i];
+            num = i + 1;
+            oneText.innerHTML = answers[i][0];
+            twoText.innerHTML = answers[i][1];
+            threeText.innerHTML = answers[i][2];
+            fourText.innerHTML = answers[i][3];
+            answer = key[i];
+        }
+        changeQuestion(i);
+    </script>
+    
+</html>

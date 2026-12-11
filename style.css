@@ -70,6 +70,12 @@ body {
     border-radius: 12px;
 }
 
+#spanconfoot {
+    margin-left: 10px;
+}
+
+
+
 .button {
     width: 500px;
     height: 60px;
@@ -121,8 +127,9 @@ button {
 
 #game-button {
     margin-left: 10px;
-    margin-top: 10px;
+    margin-top: 20px;
     width: 300px;
+    margin-bottom: 10px;
     height: 50px;
     background-color: darkgray;
 
@@ -181,15 +188,8 @@ button {
 .text-row {
     display: flex;
     flex-direction: row;
-    gap: 375px;
-    padding: 1px;
-    margin-left: 160px;
     font-size: 50px;
     font: sans-serif;
-}
-
-#underKorean {
-    margin-left
 }
 
 header {
@@ -235,8 +235,18 @@ header {
     margin-top: 10px;
 }
 
-.russianfoot {
-    margin-top: 300px;
+#russianfoot, #spanishfoot, #koreanfoot  {
+    margin-top: 275px;
+    margin-left: 10px;
+}
+
+#spanfutfoot, #spanimperfoot, #spanimsubfoot,
+ #spanverbsfoot, #spanroomsfoot, #spanprofessionsfoot, 
+ #spanplacesfoot, #spannumfoot, #spankitchenfoot, #spanfoodfoot, 
+ #spanfillfoot, #spancolorfoot, #spanbedfoot, #spananimalfoot, 
+ #spanadjectivefoot, #rusverbsfoot, #spaninfutfoot, #spanpresfoot
+ #spanpresperffoot
+ {
     margin-left: 10px;
 }
 
@@ -293,7 +303,7 @@ header {
 #welcome {
     display: flex;
     align-items: center;
-    font-size: xx-large;
+    font-size: 40px;
     font: sans-serif;
     
 }
@@ -388,5 +398,56 @@ header {
 #setting-text {
     margin-top: 10px;
     font-size: x-large;
+}
 
+#rusbedfoot {
+    margin-top: 20px;
+    margin-left: 10px;
+}
+
+#ruscolfoot {
+    margin-top: 45px;
+    margin-left: 10px;
+}
+
+#underRussian{
+    margin-left: 350px;
+}
+#underSpanish {
+    margin-left: 350px;
+}
+#underKorean {
+    margin-left: 180px;
+}
+#message-row{
+    margin-top: 10px;
+}
+.rusgamefoot, .spangamefoot, .korgamefoot {
+    margin-left: 10px;
+    margin-top: 30px;
+}
+
+#rusnomfoot {
+    margin-left: 10px;
+}
+
+#rusfilfoot {
+    margin-left: 10px;
+}
+
+#rusnumfoot {
+    margin-left: 10px;
+}
+
+#frontfoot {
+    margin-top: 45px;
+}
+
+#captionnom {
+    position: fixed;
+    right: 30px;
+    width: 330px;
+    margin-top: 550px;
+    height: 30px;
+    font-size: 20px;
 }
