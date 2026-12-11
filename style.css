@@ -70,6 +70,12 @@ body {
     border-radius: 12px;
 }
 
+#spanconfoot {
+    margin-left: 10px;
+}
+
+
+
 .button {
     width: 500px;
     height: 60px;
@@ -121,8 +127,9 @@ button {
 
 #game-button {
     margin-left: 10px;
-    margin-top: 10px;
+    margin-top: 20px;
     width: 300px;
+    margin-bottom: 10px;
     height: 50px;
     background-color: darkgray;
 
@@ -154,8 +161,8 @@ button {
 }
 .flag {
     width: 375px;
-    height: 200x;
-    margin-left: 40px;
+    height: 250x;
+    margin-left: 60px;
     margin-right: 40px;
     margin-top: 50px;
 }
@@ -181,9 +188,6 @@ button {
 .text-row {
     display: flex;
     flex-direction: row;
-    gap: 335px;
-    padding: 1px;
-    margin-left: 160px;
     font-size: 50px;
     font: sans-serif;
 }
@@ -193,6 +197,7 @@ header {
     height: 50px;
     margin: none;
 }
+
 
 .small-title {
     color: black;
@@ -214,7 +219,7 @@ header {
 .lesson-row {
     display: flex;
     flex-direction: row;
-    flex-wrap: nowrap;
+    flex-wrap: wrap;
     overflow-x: auto;
     margin-left: 10px;
     width: 1080px;
@@ -229,9 +234,20 @@ header {
 #img {
     margin-top: 10px;
 }
-#russianfoot {
-    margin-top: 200px;
-    margin-left: 30px;
+
+#russianfoot, #spanishfoot, #koreanfoot  {
+    margin-top: 275px;
+    margin-left: 10px;
+}
+
+#spanfutfoot, #spanimperfoot, #spanimsubfoot,
+ #spanverbsfoot, #spanroomsfoot, #spanprofessionsfoot, 
+ #spanplacesfoot, #spannumfoot, #spankitchenfoot, #spanfoodfoot, 
+ #spanfillfoot, #spancolorfoot, #spanbedfoot, #spananimalfoot, 
+ #spanadjectivefoot, #rusverbsfoot, #spaninfutfoot, #spanpresfoot
+ #spanpresperffoot
+ {
+    margin-left: 10px;
 }
 
 .title-row {
@@ -287,7 +303,7 @@ header {
 #welcome {
     display: flex;
     align-items: center;
-    font-size: xx-large;
+    font-size: 40px;
     font: sans-serif;
     
 }
@@ -334,7 +350,7 @@ header {
 }
 
 #settings {
-    margin-left: 750px;
+    margin-left: 1120px;
     text-decoration: none;
     color: whitesmoke;
     font-size: 35px;
@@ -352,7 +368,7 @@ header {
 }
 
 .eng {
-    margin-right: 10px;
+    margin-right: 5px;
     margin-top: 15px;
     font-size: large;
 }
@@ -372,7 +388,7 @@ header {
     height: 40px;
     margin-top: 5px;
     color: black;
-    margin-right: 10px;
+    margin-right: 9px;
 }
 #setting {
     display: flex;
@@ -382,5 +398,56 @@ header {
 #setting-text {
     margin-top: 10px;
     font-size: x-large;
+}
 
+#rusbedfoot {
+    margin-top: 20px;
+    margin-left: 10px;
+}
+
+#ruscolfoot {
+    margin-top: 45px;
+    margin-left: 10px;
+}
+
+#underRussian{
+    margin-left: 350px;
+}
+#underSpanish {
+    margin-left: 350px;
+}
+#underKorean {
+    margin-left: 180px;
+}
+#message-row{
+    margin-top: 10px;
+}
+.rusgamefoot, .spangamefoot, .korgamefoot {
+    margin-left: 10px;
+    margin-top: 30px;
+}
+
+#rusnomfoot {
+    margin-left: 10px;
+}
+
+#rusfilfoot {
+    margin-left: 10px;
+}
+
+#rusnumfoot {
+    margin-left: 10px;
+}
+
+#frontfoot {
+    margin-top: 45px;
+}
+
+#captionnom {
+    position: fixed;
+    right: 30px;
+    width: 330px;
+    margin-top: 550px;
+    height: 30px;
+    font-size: 20px;
 }
