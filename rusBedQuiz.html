@@ -113,30 +113,75 @@
             "How would you say \"Rug\" in Russian?",
             "How would you say \"Curtains\" in Russian?",
             "How would you say \"Book\" in Russian?",
-            "How would you say \"Rug\" in Russian?"
+            "How would you say \"Mirror\" in Russian?",
+            "How would you say \"Slippers\" in Russian?",
+            "How would you say \"Drawer\" in Russian?",
+            "How would you say \"Dresser\" in Russian?",
+            "How would you say \"Desk\" in Russian?",
+            "How would you say \"Duvet\" in Russian?",
+            "How would you say \"Bedside Table\" in Russian?",
+            "How would you say \"Shelf\" in Russian?",
+            "How would you say \"Clothes Hanger\" in Russian?",
+            "How would you say \"Laundry Basket\" in Russian?",    
+            "How would you say \"Bed Sheet\" in Russian", 
         ];
 
         let answers = [
-            ["", "", "", ""],
-            ["", "", "", ""],
-            ["", "", "", ""],
-            ["", "", "", ""],
-            ["", "", "", ""],
-            ["", "", "", ""],
-            ["", "", "", ""],
-            ["", "", "", ""],
-            ["", "", "", ""],
-            ["", "", "", ""],
-            ["", "", "", ""],
-            ["", "", "", ""],
-            ["", "", "", ""],
-            ["", "", "", ""],
-            ["", "", "", ""],
-            ["", "", "", ""],
+            ["одеяло", "подушка", "простыня", "полка"],
+            ["кровать", "матрас", "зеркало ", "ковёр"],
+            ["одеяло", "одежда", "будильник", "шторы"],
+            ["стул", "полка", "ящик", "шкаф"],
+            ["окно", "зеркало ", "книга", "лампа"],
+            ["тапочки", "стул", "стол", "комод"],
+            ["тумбочка", "матрас", "кровать", "белья"],
+            ["подушка", "прикроватная тумбочка", "будильник", "книга"],
+            ["стул", "стол", "белья", "матрас"],
+            ["лампа", "зеркало ", "одежда", "ковёр"],
+            ["шкаф", "дверь", "кровать", "пуховое одеяло"],
+            ["одеяло", "одежда", "окно", "полка"],
+            ["дверь", "ковёр", "стул", "будильник"],
+            ["шторы", "ящик", "стол", "комод"],
+            ["матрас", "комод", "книга", "ковёр"],
+            ["зеркало", "будильник", "шкаф", "белья"],
+            ["вешалка", "прикроватная тумбочка", "шторы", "тапочки"],
+            ["пуховое одеяло", "полка", "стул", "ящик"],
+            ["шкаф", "корзина для белья", "комод", "одежда"],
+            ["шторы", "письменный стол", "вешалка", "подушка"],
+            ["окно", "зеркало", "кровать", "пуховое одеяло"],
+            ["прикроватная тумбочка", "простыня", "полка", "тапочки"],
+            ["подушка", "полка","ящик","книга"],
+            ["матрас", "шкаф", "вешалка", "окно"],
+            ["тапочки", "ковёр", "лампа", "корзина для белья"],
+            ["простыня", "прикроватная тумбочка", "зеркало", "шкаф"]
                 
         ];
 
         let key = [
+            "\"подушка\"",
+            "\"кровать\"",
+            "\"одеяло\"",
+            "\"шкаф\"",
+            "\"стол\"",
+            "\"матрас\"",
+            "\"будильник\"",
+            "\"cтул\"",
+            "\"одежда\"",
+            "\"дверь\"",
+            "\"окно\"",
+            "\"ковёр\"",
+            "\"шторы\"",
+            "\"книга\"",
+            "\"зеркало\"",
+            "\"тапочки\"",
+            "\"ящик\"",
+            "\"комод\"",
+            "\"письменный стол\"",
+            "\"пуховое одеяло\"", 
+            "\"прикроватная тумбочка\"",
+            "\"полка\"",
+            "\"вешалка\"",
+            "\"корзина для белья\"",
+            "\"простыня\""
             
 
         ];
@@ -150,7 +195,7 @@
 
         one.onclick =  async function(event) {
             event.preventDefault();
-            if (num == 2 || num == 3 || num == 9 || num == 14 || num == 16) {
+            if (num == 2 || num == 3 || num == 9 || num == 14 || num == 16 || num == 21 || num == 24) {
                 congrats.style.visibility = "visible";
                 congrats.innerHTML = "Correct!";
                 await sleep(1000);
@@ -204,7 +249,7 @@
         }
         two.onclick = async function(event) {
             event.preventDefault();
-            if (num == 1 || num == 7 || num == 11 || num == 13) {
+            if (num == 1 || num == 7 || num == 11 || num == 13 || num == 19 || num == 22) {
                 congrats.style.visibility = "visible";
                 congrats.innerHTML = "Correct!";
                 await sleep(1000);
@@ -257,7 +302,7 @@
         }
         three.onclick = async function(event) {
             event.preventDefault();
-            if (num == 6 || num == 8 || num == 10 || num == 12 || num == 15) {
+            if (num == 6 || num == 8 || num == 10 || num == 12 || num == 15 || num == 18 || num == 23) {
                 congrats.style.visibility = "visible";
                 congrats.innerHTML = "Correct!";
                 await sleep(1000);
@@ -310,7 +355,7 @@
         }
         four.onclick = async function(event) {
             event.preventDefault();
-            if (num == 4 || num == 5) {
+            if (num == 4 || num == 5 || num == 17 || num == 18 || num == 20) {
                 congrats.style.visibility = "visible";
                 congrats.innerHTML = "Correct!";
                 await sleep(1000);
