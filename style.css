@@ -466,6 +466,11 @@ header {
     margin-bottom: 20px;
 }
 
+.row {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
 .vocab-row {
     display: flex;
     flex-direction: row;
