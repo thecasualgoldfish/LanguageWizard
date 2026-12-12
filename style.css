@@ -393,7 +393,7 @@ header {
 }
 
 .audio {
-    width: 200px;
+    width: 175px;
     height: 40px;
     margin-top: 5px;
     color: black;
@@ -477,6 +477,6 @@ header {
     flex-wrap: wrap;
     overflow-x: auto;
     margin-left: 10px;
-    width: 1080px;
+    width: 1100px;
     margin-bottom: 20px;
 }
