@@ -84,22 +84,23 @@
         title.innerHTML = "What is the word?";
         known.style.visibility = "hidden";
         unknown.style.visibility = "hidden";
-    
+        getName();
         function getName() {
             form.onsubmit = function(event) {
                 event.preventDefault();
-                key = input.value;
+                let key = input.value;
                 title.innerHTML = "What does it mean?";
                 input.value = "";
+                getMeaning(key);   
                 stop.onclick = function(event) {
                     alert("Please wait until you have entered the meaning.");
                 }
-                getMeaning(key);   
+                
             }   
         }
 
-        function getMeaning(key){
-            form.onsubmit = function(event) {
+        async function getMeaning(key){
+            await form.onsubmit == function(event) {
                 event.preventDefault();
                 cards[key] = input.value;
                 title.innerHTML = "What does it mean?";
@@ -142,5 +143,6 @@
             }
 
         }
+        getName();
     </script>
 </html>
