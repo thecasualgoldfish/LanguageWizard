@@ -414,6 +414,16 @@ header {
     flex-wrap: wrap;
 }
 
+.roman {
+    margin-left: 10px;
+    margin-right: 5px;
+}
+
+
+#hard, #soft {
+    margin-right: 25px;
+    margin-left: 10px;
+}
 .low-letter {
     margin-left: 2px;
 }
