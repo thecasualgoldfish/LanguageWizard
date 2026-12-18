@@ -36,6 +36,9 @@
         </div>
         <div id = "message-row">
             <h1 id="no"></h1>
+            <audio controls id="ansound">
+                <source src="rusYOU.mp3">
+            </audio>
         </div>
         <div id="sure">You have completed the game, do you want to play again?</div>
         <div id = row-button>
@@ -87,6 +90,7 @@
         let fourText = document.querySelector("#fourText");
         let congrats = document.querySelector("#congrats");
         let sorry = document.querySelector("#no");
+        let answer_audio = document.querySelector("#ansound");
         let again = document.querySelector("#again");
         let nothanks = document.querySelector("#nothanks");
         let sure = document.querySelector("#sure");
@@ -95,6 +99,7 @@
         again.style.visibility = "hidden";
         nothanks.style.visibility = "hidden";
         sure.style.visibility = "hidden"; 
+        answer_audio.style.visibility = "hidden";
                     
         let questions = [
             "How would you pronounce \"А\"?",
@@ -107,83 +112,95 @@
             "How would you pronounce \"Ж\"?",
             "How would you pronounce \"З\"?",
             "How would you pronounce \"И\"?",
-            "How would you pronounce \"\"?",
-            "How would you pronounce \"\"?",
-            "How would you pronounce \"\"?",
-            "How would you pronounce \"\"?",
-            "How would you pronounce \"\"?",
-            "How would you pronounce \"\"?",
-            "How would you pronounce \"\"?",
-            "How would you pronounce \"\"?",
-            "How would you pronounce \"\"?",
-            "How would you pronounce \"\"?",
-            "How would you pronounce \"\"?",
-            "How would you pronounce \"\"?",
-            "How would you pronounce \"\"?",
-            "How would you pronounce \"\"?",
-            "How would you pronounce \"\"?",
-            "How would you pronounce \"\"?",
+            "How would you pronounce \"Й\"?",
+            "How would you pronounce \"К\"?",
+            "How would you pronounce \"Л\"?",
+            "How would you pronounce \"М\"?",
+            "How would you pronounce \"Н\"?",
+            "How would you pronounce \"О\"?",
+            "How would you pronounce \"П\"?",
+            "How would you pronounce \"Р\"?",
+            "How would you pronounce \"С\"?",
+            "How would you pronounce \"Т\"?",
+            "How would you pronounce \"У\"?",
+            "How would you pronounce \"Ф\"?",
+            "How would you pronounce \"\"",
+            "How would you pronounce \"Ц\"?",
+            "How would you pronounce \"Ч\"?",
+            "How would you pronounce \"Ш\"?",
+            "How would you pronounce \"Щ\"?",
+            "How would you pronounce \"Ы\"?",
+            "How would you pronounce \"Э\"?",
+            "How would you pronounce \"Ю\"?",
+            "How would you pronounce \"Я\"?",
         ];
 
         let answers = [
-            ["", "", "", ""],
-            ["", "", "", ""],
-            ["", "", "", ""],
-            ["", "", "", ""],
-            ["", "", "", ""],
-            ["", "", "", ""],
-            ["", "", "", ""],
-            ["", "", "", ""],
-            ["", "", "", ""],
-            ["", "", "", ""],
-            ["", "", "", ""],
-            ["", "", "", ""],
-            ["", "", "", ""],
-            ["", "", "", ""],
-            ["", "", "", ""],
-            ["", "", "", ""],
-            ["", "", "", ""],
-            ["", "", "", ""],
-            ["", "", "", ""],
-            ["", "", "", ""],
-            ["", "", "", ""],
-            ["", "", "", ""],
-            ["", "", "", ""],
-            ["", "", "", ""],
-            ["", "", "", ""],
-            ["", "", "", ""],
+            ["rusA.mp3", "rusYA.mp3", "rusYE.mp3", "rusO.mp3"], 1
+            ["rusV.mp3", "rusB.mp3", "rusE.mp3", "rusM.mp3"], 2
+            ["rusB.mp3", "rusE.mp3", "rusM.mp3", "rusV.mp3"], 4
+            ["rusG.mp3", "rusN.mp3", "rusZH.mp3", "rusP.mp3"], 1
+            ["rusK.mp3", "rusT.mp3", "rusD.mp3", "rusM.mp3"], 3
+            ["rusE.mp3", "rusYE.mp3", "rusYO.mp3", "rusF.mp3"], 2
+            ["rusYE.mp3", "rusE.mp3", "rusZ.mp3", "rusYO.mp3"], 4
+            ["rusZ.mp3", "rusZH.mp3", "rusTS.mp3", "rusS.mp3"],  2
+            ["rusZ.mp3", "rusTS.mp3", "rusCH.mp3", "rusZH.mp3"], 1
+            ["rusYE.mp3", "rusI.mp3", "rusEE.mp3", "rusE.mp3"], 2
+            ["rusI.mp3", "rusYE.mp3", "rusEE.mp3", "rusE.mp3"], 3
+            ["rusK.mp3", "rusL.mp3", "rusHardSH.mp3", "rusE.mp3"], 1
+            ["rusP.mp3", "rusL.mp3", "rusN.mp3", "rusD.mp3"], 2
+            ["rusN.mp3", "rusT.mp3", "rusR.mp3", "rusM.mp3"], 4
+            ["rusM.mp3", "rusN.mp3", "rusK.mp3", "rusH.mp3"], 2
+            ["rusA.mp3", "rusE.mp3", "rusO.mp3", "rusU.mp3"], 3
+            ["rusL.mp3", "rusD.mp3", "rusP.mp3", "rusR.mp3"], 3
+            ["rusP.mp3", "rusR.mp3", "rusL.mp3", "rusB.mp3"], 2
+            ["rusS.mp3", "rusK.mp3", "rusO.mp3", "rusA.mp3"], 1
+            ["rusD.mp3", "rusK.mp3", "rusR.mp3", "rusT.mp3"], 4
+            ["rusI.mp3", "rusEE.mp3", "rusU.mp3", "rusYE.mp3"], 3
+            ["rusF.mp3", "rusO.mp3", "rusT.mp3", "rusZH.mp3"], 1
+            ["rusZH.mp3", "rusH.mp3", "rusK.mp3", "rusP.mp3"], 2
+            ["rusCH.mp3", "rusD.mp3", "rusS.mp3", "rusTS.mp3"], 4
+            ["rusTS.mp3", "rusZH.mp3", "rusCH.mp3", "rusS.mp3"], 3
+            ["rusS.mp3", "rusSH.mp3", "rusSoftSH.mp3", "rusCH.mp3"], 2
+            ["rusSoftSH.mp3", "rusSH.mp3", "rusCH.mp3", "rusS.mp3"], 1
+            ["rusUY.mp3", "rusU.mp3", "rusI.mp3", "rusEE.mp3"], 1
+            ["rusYE.mp3", "rusYO.mp3", "rusE.mp3", "rusZ.mp3"], 3
+            ["rusUY.mp3", "rusU.mp3", "rusE.mp3", "rusYOU.mp3"], 4
+            ["rusA.mp3", "rusYA.mp3", "rusYE.mp3", "rusR.mp3"], 2
+
         ];
 
         let key = [
-            "\"\"",
-            "\"\"",
-            "\"\"",
-            "\"\"",
-            "\"\"",
-            "\"\"",
-            "\"\"",
-            "\"\"",
-            "\"\"",
-            "\"\"",
-            "\"\"",
-            "\"\"",
-            "\"\"",
-            "\"\"",
-            "\"\"",
-            "\"\"",
-            "\"\"",
-            "\"\"",
-            "\"\"",
-            "\"\"", 
-            "\"\"",
-            "\"\"",
-            "\"\"",
-            "\"\"",
-            "\"\"",
-            "\"\"",
-            "\"\""
-            
-
+            "\"rusA.mp3\"",
+            "\"rusB.mp3\"",
+            "\"rusV.mp3\"",
+            "\"rusG.mp3\"",
+            "\"rusD.mp3\"",
+            "\"rusYE.mp3\"",
+            "\"rusYO.mp3\"",
+            "\"rusZH.mp3\"",
+            "\"rusZ.mp3\"",
+            "\"rusI.mp3\"",
+            "\"rusEE.mp3\"",
+            "\"rusK.mp3\"",
+            "\"rusL.mp3\"",
+            "\"rusM.mp3\"",
+            "\"rusN.mp3\"",
+            "\"rusO.mp3\"",
+            "\"rusP.mp3\"",
+            "\"rusR.mp3\"",
+            "\"rusS.mp3\"",
+            "\"rusT.mp3\"", 
+            "\"rusU.mp3\"",
+            "\"rusF.mp3\"",
+            "\"rusH.mp3\"",
+            "\"rusTS.mp3\"",
+            "\"rusCH.mp3\"",
+            "\"rusSH.mp3\"",
+            "\"rusSoftSH.mp3\"",
+            "\"rusE.mp3\"",
+            "\"rusYOU.mp3\"",
+            "\"rusYA.mp3\"",
         ];
         let num;
         let answer;
@@ -414,10 +431,10 @@
             nothanks.style.visibility = "hidden";
             question.innerHTML = questions[i];
             num = i + 1;
-            oneText.innerHTML = answers[i][0];
-            twoText.innerHTML = answers[i][1];
-            threeText.innerHTML = answers[i][2];
-            fourText.innerHTML = answers[i][3];
+            oneText.src = answers[i][0];
+            twoText.src = answers[i][1];
+            threeText.src = answers[i][2];
+            fourText.src = answers[i][3];
             answer = key[i];
         }
         changeQuestion(i);
