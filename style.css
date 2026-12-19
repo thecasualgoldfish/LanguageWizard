@@ -22,6 +22,18 @@ body {
     font-size: 30px;
 }
 
+#ansound {
+    margin-left: 10px;
+}
+#no {
+    font-size: 30px;
+    margin-top: 20px;
+}
+
+.game-title  {
+    font-size: 35px;
+    margin-top: 10px;
+}
 #button-stop {
     display: flex;
     justify-content: center;
