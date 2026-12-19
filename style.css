@@ -30,6 +30,11 @@ body {
     margin-top: 20px;
 }
 
+#ok {
+    border-radius: 1px;
+    width: 60px;
+    height: 30px;
+}
 .game-title  {
     font-size: 35px;
     margin-top: 10px;
@@ -337,6 +342,7 @@ header {
 #congrats {
     margin-top: 0px;
     margin-bottom: 0px;
+    font-size: 30px;
 }
 
 #no {

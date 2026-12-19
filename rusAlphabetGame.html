@@ -270,7 +270,6 @@
             else {
                 sorry.style.visibility = "visible";
                 answer_audio.style.visibility = "visible";
-                answer_audio.src = answer;
                 sorry.innerHTML = "Sorry, that's incorrect. Here is the correct answer: "
                 ok.style.visibility = "visible";
                 ok.onclick = async function(event) {
@@ -331,7 +330,6 @@
             else {
                 sorry.style.visibility = "visible";
                 answer_audio.style.visibility = "visible";
-                answer_audio.src = answer;
                 sorry.innerHTML = "Sorry, that's incorrect. Here is the correct answer: "
                 ok.style.visibility = "visible";
                 ok.onclick = async function(event) {
@@ -392,7 +390,6 @@
             else {
                 sorry.style.visibility = "visible";
                 answer_audio.style.visibility = "visible";
-                answer_audio.src = answer;
                 sorry.innerHTML = "Sorry, that's incorrect. Here is the correct answer: "
                 ok.style.visibility = "visible";
                 ok.onclick = async function(event) {
@@ -454,7 +451,6 @@
             else {
                 sorry.style.visibility = "visible";
                 answer_audio.style.visibility = "visible";
-                answer_audio.src = answer;
                 sorry.innerHTML = "Sorry, that's incorrect. Here is the correct answer: "
                 ok.style.visibility = "visible";
                 ok.onclick = async function(event) {
@@ -493,11 +489,11 @@
             nothanks.style.visibility = "hidden";
             question.innerHTML = questions[i];
             num = i + 1;
+            answer_audio.src = key[i];
             oneSound.src = answers[i][0];
             twoSound.src = answers[i][1];
             threeSound.src = answers[i][2];
             fourSound.src = answers[i][3];
-            answer = key[i];
         }
         changeQuestion(i);
     </script>
