@@ -17,19 +17,40 @@
         </h1>
         <p id="quest"></p>
         <div id="button-row">
-            <button class="button" id="opt1">
-                <div class="text" id ="oneText"></div> 
-            </button>
-            <button class="button" id="opt2">
-                <div  class="text" id ="twoText"></div> 
-            </button>
-            <button class ="button" id="opt3">
-                <div class="text" id ="threeText"></div>    
-            </button>
-            <button class="button" id="opt4">
-                <div class="text" id ="fourText"></div>              
-            </button>          
-            </button>
+            <div class="button-audio">
+                <button class="button_select" id="opt1">
+                    <div></div> 
+                </button>
+                <audio controls id="oneSound">
+                <source>
+            </audio>
+            </div>
+            
+            <div class="button-audio">
+                <button class="button_select" id="opt2">
+                    <div></div> 
+                </button>
+                <audio controls id="twoSound">
+                <source>
+            </audio>
+            </div>
+            <div class="button-audio">
+                <button class ="button_select" id="opt3">
+                    <div></div>    
+                </button>
+                <audio controls id="threeSound">
+                    <source>
+                </audio>
+            </div>
+            <div class="button-audio">
+                <button class="button_select" id="opt4">
+                    <div></div>              
+                </button> 
+                <audio controls id="fourSound">
+                <source>
+                </audio>
+
+            </div>
         </div>
         <div id="message-row">
             <h1 id="congrats"></h1>
@@ -37,9 +58,15 @@
         <div id = "message-row">
             <h1 id="no"></h1>
             <audio controls id="ansound">
-                <source src="rusYOU.mp3">
+                <source>
             </audio>
         </div>
+        <div id="message-row">
+            <button id="ok">
+                OK
+            </button>
+        </div>
+
         <div id="sure">You have completed the game, do you want to play again?</div>
         <div id = row-button>
             <button id = "again">Yes, play again</button>
@@ -84,18 +111,20 @@
         let four = document.querySelector("#opt4");
         let question = document.querySelector("#quest");
         let buttons = document.querySelectorAll(".button");
-        let oneText = document.querySelector("#oneText");
-        let twoText = document.querySelector("#twoText");
-        let threeText = document.querySelector("#threeText");
-        let fourText = document.querySelector("#fourText");
+        let oneSound = document.querySelector("#oneSound");
+        let twoSound= document.querySelector("#twoSound");
+        let threeSound = document.querySelector("#threeSound");
+        let fourSound = document.querySelector("#fourSound");
         let congrats = document.querySelector("#congrats");
         let sorry = document.querySelector("#no");
         let answer_audio = document.querySelector("#ansound");
         let again = document.querySelector("#again");
         let nothanks = document.querySelector("#nothanks");
         let sure = document.querySelector("#sure");
+        let ok = document.querySelector("#ok");
         sorry.style.visibility = "hidden";
         congrats.style.visibility = "hidden";
+        ok.style.visibility = "hidden";
         again.style.visibility = "hidden";
         nothanks.style.visibility = "hidden";
         sure.style.visibility = "hidden"; 
@@ -212,7 +241,7 @@
 
         one.onclick =  async function(event) {
             event.preventDefault();
-            if (num == 2 || num == 3 || num == 9 || num == 14 || num == 16 || num == 21 || num == 24) {
+            if (num == 1 || num == 3 || num == 9 || num == 14 || num == 16 || num == 21 || num == 24) {
                 congrats.style.visibility = "visible";
                 congrats.innerHTML = "Correct!";
                 await sleep(1000);
@@ -240,33 +269,41 @@
 
             else {
                 sorry.style.visibility = "visible";
-                sorry.innerHTML = "Sorry, the answer was " + answer;
-                await sleep(1000);
-                sorry.style.visibility = "hidden";
-                if (i == 23) {
-                    await sleep(1000);
-                    congrats.style.visibility = "hidden";
-                    again.style.visibility = "visible";
-                    nothanks.style.visibility = "visible";
-                    sure.style.visibility = "visible"; 
-                    again.onclick = function(event) {
-                        i = 0;  
+                answer_audio.style.visibility = "visible";
+                answer_audio.src = answer;
+                sorry.innerHTML = "Sorry, that's incorrect. Here is the correct answer: "
+                ok.style.visibility = "visible";
+                ok.onclick = async function(event) {
+                    event.preventDefault();
+                    ok.style.visibility = "hidden";
+                    sorry.style.visibility = "hidden";
+                    answer_audio.style.visibility = "hidden";
+                
+                    if (i == 23) {
+                        await sleep(1000);
+                        congrats.style.visibility = "hidden";
+                        again.style.visibility = "visible";
+                        nothanks.style.visibility = "visible";
+                        sure.style.visibility = "visible"; 
+                        again.onclick = function(event) {
+                            i = 0;  
+                            changeQuestion(i);
+                        }
+                        nothanks.onclick = function(event) {
+                            window.location.href = "index.html";
+                            return;
+                        }
+                    }
+                    else {
+                        i++;
                         changeQuestion(i);
                     }
-                    nothanks.onclick = function(event) {
-                        window.location.href = "index.html";
-                        return;
-                    }
-                }
-                else {
-                    i++;
-                    changeQuestion(i);
                 }
             }
         }
         two.onclick = async function(event) {
             event.preventDefault();
-            if (num == 1 || num == 7 || num == 11 || num == 13 || num == 19 || num == 22) {
+            if (num == 2 || num == 7 || num == 11 || num == 13 || num == 19 || num == 22) {
                 congrats.style.visibility = "visible";
                 congrats.innerHTML = "Correct!";
                 await sleep(1000);
@@ -293,27 +330,35 @@
             }
             else {
                 sorry.style.visibility = "visible";
-                sorry.innerHTML = "Sorry, the answer was " + answer;
-                await sleep(1000);
-                sorry.style.visibility = "hidden";
-                if (i == 23) {
-                    await sleep(1000);
-                    congrats.style.visibility = "hidden";
-                    again.style.visibility = "visible";
-                    nothanks.style.visibility = "visible";
-                    sure.style.visibility = "visible"; 
-                    again.onclick = function(event) {
-                        i = 0;  
+                answer_audio.style.visibility = "visible";
+                answer_audio.src = answer;
+                sorry.innerHTML = "Sorry, that's incorrect. Here is the correct answer: "
+                ok.style.visibility = "visible";
+                ok.onclick = async function(event) {
+                    event.preventDefault();
+                    ok.style.visibility = "hidden";
+                    sorry.style.visibility = "hidden";
+                    answer_audio.style.visibility = "hidden";
+                
+                    if (i == 23) {
+                        await sleep(1000);
+                        congrats.style.visibility = "hidden";
+                        again.style.visibility = "visible";
+                        nothanks.style.visibility = "visible";
+                        sure.style.visibility = "visible"; 
+                        again.onclick = function(event) {
+                            i = 0;  
+                            changeQuestion(i);
+                        }
+                        nothanks.onclick = function(event) {
+                            window.location.href = "index.html";
+                            return;
+                        }
+                    }
+                    else {
+                        i++;
                         changeQuestion(i);
                     }
-                    nothanks.onclick = function(event) {
-                        window.location.href = "index.html";
-                        return;
-                    }
-                }
-                else {
-                    i++;
-                    changeQuestion(i);
                 }
             }
         }
@@ -346,27 +391,36 @@
             }
             else {
                 sorry.style.visibility = "visible";
-                sorry.innerHTML = "Sorry, the answer was " + answer;
-                await sleep(1000);
-                sorry.style.visibility = "hidden";
-                if (i == 23) {
-                    await sleep(1000);
-                    congrats.style.visibility = "hidden";
-                    again.style.visibility = "visible";
-                    nothanks.style.visibility = "visible";
-                    sure.style.visibility = "visible"; 
-                    again.onclick = function(event) {
-                        i = 0;  
+                answer_audio.style.visibility = "visible";
+                answer_audio.src = answer;
+                sorry.innerHTML = "Sorry, that's incorrect. Here is the correct answer: "
+                ok.style.visibility = "visible";
+                ok.onclick = async function(event) {
+                    event.preventDefault();
+                    ok.style.visibility = "hidden";
+                    sorry.style.visibility = "hidden";
+                    answer_audio.style.visibility = "hidden";
+                
+                    if (i == 23) {
+                        await sleep(1000);
+                        congrats.style.visibility = "hidden";
+                        again.style.visibility = "visible";
+                        nothanks.style.visibility = "visible";
+                        sure.style.visibility = "visible"; 
+                        again.onclick = function(event) {
+                            i = 0;  
+                            changeQuestion(i);
+                        }
+                        nothanks.onclick = function(event) {
+                            window.location.href = "index.html";
+                            return;
+                        }
+                    }
+                    else {
+                        i++;
                         changeQuestion(i);
+                    
                     }
-                    nothanks.onclick = function(event) {
-                        window.location.href = "index.html";
-                        return;
-                    }
-                }
-                else {
-                    i++;
-                    changeQuestion(i);
                 }
             }
         }
@@ -399,30 +453,38 @@
             }
             else {
                 sorry.style.visibility = "visible";
-                sorry.innerHTML = "Sorry, the answer was " + answer;
-                await sleep(1000);
-                sorry.style.visibility = "hidden";
-                if (i == 23) {
-                    await sleep(1000);
-                    congrats.style.visibility = "hidden";
-                    again.style.visibility = "visible";
-                    nothanks.style.visibility = "visible";
-                    sure.style.visibility = "visible"; 
-                    again.onclick = function(event) {
-                        i = 0;  
+                answer_audio.style.visibility = "visible";
+                answer_audio.src = answer;
+                sorry.innerHTML = "Sorry, that's incorrect. Here is the correct answer: "
+                ok.style.visibility = "visible";
+                ok.onclick = async function(event) {
+                    event.preventDefault();
+                    ok.style.visibility = "hidden";
+                    sorry.style.visibility = "hidden";
+                    answer_audio.style.visibility = "hidden";
+                
+                    if (i == 23) {
+                        await sleep(1000);
+                        congrats.style.visibility = "hidden";
+                        again.style.visibility = "visible";
+                        nothanks.style.visibility = "visible";
+                        sure.style.visibility = "visible"; 
+                        again.onclick = function(event) {
+                            i = 0;  
+                            changeQuestion(i);
+                        }
+                        nothanks.onclick = function(event) {
+                            window.location.href = "index.html";
+                            return;
+                        }
+                    }
+                    else {
+                        i++;
                         changeQuestion(i);
                     }
-                    nothanks.onclick = function(event) {
-                        window.location.href = "index.html";
-                        return;
-                    }
-                }
-                else {
-                    i++;
-                    changeQuestion(i);
                 }
             }
-            
+                
         }
         
         function changeQuestion(i) {
@@ -431,10 +493,10 @@
             nothanks.style.visibility = "hidden";
             question.innerHTML = questions[i];
             num = i + 1;
-            oneText.src = answers[i][0];
-            twoText.src = answers[i][1];
-            threeText.src = answers[i][2];
-            fourText.src = answers[i][3];
+            oneSound.src = answers[i][0];
+            twoSound.src = answers[i][1];
+            threeSound.src = answers[i][2];
+            fourSound.src = answers[i][3];
             answer = key[i];
         }
         changeQuestion(i);
