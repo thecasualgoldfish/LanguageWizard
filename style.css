@@ -364,8 +364,9 @@ header {
 .statement {
     margin-top: 15px;
     margin-bottom: 15px;
-    font-size: x-large;
+    font-size: xx-large;
     margin-left: 10px;
+
     font: sans-serif;
 
 }
