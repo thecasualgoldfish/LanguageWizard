@@ -399,6 +399,15 @@ header {
     margin-top: 15px;
 }
 
+header {
+    height: 60px;
+    font-size: 25px;
+    
+}
+.nav-link {
+    color: whitesmoke;
+}
+
 #settings {
     margin-left: 1175px;
     text-decoration: none;
@@ -555,6 +564,7 @@ header {
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
+    
 }
 .vocab-row {
     display: flex;
