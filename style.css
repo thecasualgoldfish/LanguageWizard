@@ -587,3 +587,11 @@ header {
     width: 1200px;
     margin-bottom: 20px;
 }
+
+#cardRow {
+  display: flex;
+    justify-content: center;
+    height: 450px;
+    margin-top: 20px;
+    margin-bottom: 1px;
+}

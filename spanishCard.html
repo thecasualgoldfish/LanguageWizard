@@ -33,7 +33,7 @@
         <div class="title-page">
             <span id="title"></span>
         </div>
-        <div id="card-row">
+        <div id="cardRow">
             <div id="card"> 
                 <form id="form">
                     <input id="input" required>
@@ -99,28 +99,17 @@
         title.innerHTML = "What is the word?";
         known.style.visibility = "hidden";
         unknown.style.visibility = "hidden";
-        getName();
+        stop.style.visibility = "hidden";
         function getName() {
+            stop.style.visibility = "visible";
             form.onsubmit = function(event) {
                 event.preventDefault();
                 let key = input.value;
                 title.innerHTML = "What does it mean?";
                 input.value = "";
-                getMeaning(key);   
-                stop.onclick = function(event) {
-                    alert("Please wait until you have entered the meaning.");
-                }
-                
+                getMeaning(key);            
             }   
-        }
-
-        async function getMeaning(key){
-            await form.onsubmit == function(event) {
-                event.preventDefault();
-                cards[key] = input.value;
-                title.innerHTML = "What does it mean?";
-                input.value = "";
-                stop.onclick = function(event) {
+            stop.onclick = function(event) {
                     event.preventDefault();
                     let keys = Object.keys(cards);
                     let vals = Object.values(cards);
@@ -131,7 +120,7 @@
                         title.innerHTML  = "What does this word mean?";
                         cardClicker.onclick = function(event) {
                             event.preventDefault();
-                            cardClick.innerHTML = vals[i];
+                            cardClicker.innerHTML = vals[i];
                             title.innerHTML = "It means";
                             known.style.visibility = "visible";
                             unknown.style.visibility = "visible";
@@ -140,7 +129,7 @@
                             }
                             known.onclick = function(event) {
                                 event.preventDefault();
-                                delete dict.key[i];
+                                delete card.key[i];
                                 unknown.style.visibility = "hidden";
                                 known.style.visibility = "hidden";
                             }
@@ -155,8 +144,16 @@
 
                     }           
                 }
+        }
+        function getMeaning(key){
+            form.onsubmit = function(event) {
+                event.preventDefault();
+                cards[key] = input.value;
+                title.innerHTML = "What does it mean?";
+                input.value = "";
+                stop.style.visibility = "hidden";
+                getName();
             }
-
         }
         getName();
     </script>
